@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37216.2 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Todo List", "Todo List.csproj", "{E88ADB47-CD12-4F73-A9A4-1542344C9392}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Repository", "..\Repository\Repository.csproj", "{7D27D56F-A361-49C2-BE10-C1160B1AE705}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Services", "..\Services\Services.csproj", "{D8173E48-F3E7-4557-B5F5-5188D70869A9}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E88ADB47-CD12-4F73-A9A4-1542344C9392}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E88ADB47-CD12-4F73-A9A4-1542344C9392}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E88ADB47-CD12-4F73-A9A4-1542344C9392}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E88ADB47-CD12-4F73-A9A4-1542344C9392}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7D27D56F-A361-49C2-BE10-C1160B1AE705}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7D27D56F-A361-49C2-BE10-C1160B1AE705}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7D27D56F-A361-49C2-BE10-C1160B1AE705}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7D27D56F-A361-49C2-BE10-C1160B1AE705}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D8173E48-F3E7-4557-B5F5-5188D70869A9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D8173E48-F3E7-4557-B5F5-5188D70869A9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D8173E48-F3E7-4557-B5F5-5188D70869A9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D8173E48-F3E7-4557-B5F5-5188D70869A9}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D4EEC7A2-9504-465D-AEBB-84F4818BD8CC}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,4 @@
+2026-05-13 21:24:25.932 +03:00 [INF] GetAllTodos was called
+2026-05-13 21:24:37.793 +03:00 [INF] CreateNewToDo called with Title=Wash Dishes
+2026-05-13 21:24:56.321 +03:00 [INF] CreateNewToDo called with Title=Home Work in Angular
+2026-05-13 21:25:07.771 +03:00 [INF] GetAllTodos was called
